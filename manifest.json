@@ -1,0 +1,11 @@
+{
+  "name": "Rock — Inteligencia Artificial",
+  "short_name": "Rock",
+  "description": "IA creada desde cero por Bruno Bouchan Dé La Vega. Chat en 6 idiomas y creación de archivos en tu dispositivo.",
+  "start_url": "/rock/",
+  "scope": "/rock/",
+  "display": "standalone",
+  "background_color": "#0a0f24",
+  "theme_color": "#0a0f24",
+  "icons": []
+}
